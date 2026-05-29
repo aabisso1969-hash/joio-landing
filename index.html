@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>JOIO — Premiere September 4, 2026</title>
+<meta name="description" content="JOIO. Premiere September 4, 2026 — Cetona, Siena · Tuscany, Italy." />
+<meta property="og:title" content="JOIO — Premiere September 4, 2026" />
+<meta property="og:description" content="Premiere September 4, 2026 — Cetona, Siena · Tuscany, Italy." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://withjoio.com" />
+<meta name="theme-color" content="#0A0A0A" />
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23FFFFFF'><path d='M12 3l1.9 5.8L20 11l-6.1 1.9L12 19l-2-6.1L4 11l6-2.2z'/><circle cx='19' cy='5' r='1'/><circle cx='5' cy='19' r='1'/></svg>" />
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { height: 100%; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+    background: #0A0A0A;
+    color: #FFFFFF;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 3rem 1.5rem;
+  }
+  .wrap {
+    max-width: 480px;
+    width: 100%;
+    text-align: center;
+  }
+  .logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 3.5rem;
+  }
+  .logo svg { width: 56px; height: 56px; }
+  .logo span {
+    font-size: 76px;
+    font-weight: 500;
+    letter-spacing: -3px;
+    line-height: 1;
+    color: #FFFFFF;
+  }
+  .marquee { margin-bottom: 2.5rem; }
+  .marquee .label {
+    font-size: 11px;
+    color: #FFFFFF;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    opacity: 0.6;
+  }
+  .marquee .date {
+    font-size: 15px;
+    color: #FFFFFF;
+    letter-spacing: 0.5px;
+    margin-top: 8px;
+    font-weight: 500;
+  }
+  .marquee .loc {
+    font-size: 13px;
+    color: #888888;
+    letter-spacing: 0.5px;
+    margin-top: 6px;
+    font-style: italic;
+    line-height: 1.5;
+  }
+  .countdown {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+    max-width: 380px;
+    margin: 0 auto 4rem;
+  }
+  .cd-num {
+    font-size: 38px;
+    font-weight: 500;
+    color: #FFFFFF;
+    line-height: 1;
+    font-variant-numeric: tabular-nums;
+  }
+  .cd-lbl {
+    font-size: 10px;
+    color: #888888;
+    margin-top: 8px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+  }
+  .cta-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    align-items: center;
+  }
+  .cta-primary {
+    display: inline-block;
+    padding: 14px 32px;
+    background: #FFFFFF;
+    color: #0A0A0A;
+    text-decoration: none;
+    border-radius: 999px;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 0.3px;
+    transition: opacity 0.2s ease;
+  }
+  .cta-primary:hover { opacity: 0.85; }
+  .cta-secondary {
+    font-size: 12px;
+    color: #888888;
+    text-decoration: none;
+    letter-spacing: 0.3px;
+    transition: color 0.2s ease;
+  }
+  .cta-secondary:hover { color: #BBBBBB; }
+  .footer {
+    margin-top: 4rem;
+    font-size: 10px;
+    color: #555555;
+    letter-spacing: 1.5px;
+  }
+  @media (max-width: 480px) {
+    .logo span { font-size: 60px; letter-spacing: -2px; }
+    .logo svg { width: 44px; height: 44px; }
+    .logo { gap: 14px; }
+    .cd-num { font-size: 32px; }
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="logo">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M12 3l1.9 5.8L20 11l-6.1 1.9L12 19l-2-6.1L4 11l6-2.2z" fill="#FFFFFF"/>
+        <circle cx="19" cy="5" r="1" fill="#FFFFFF"/>
+        <circle cx="5" cy="19" r="1" fill="#FFFFFF"/>
+      </svg>
+      <span>JOIO</span>
+    </div>
+
+    <div class="marquee">
+      <div class="label">Premiere</div>
+      <div class="date">September 4, 2026</div>
+      <div class="loc">Cetona, Siena<br/>Tuscany, Italy</div>
+    </div>
+
+    <div class="countdown" role="timer" aria-label="Time until premiere">
+      <div>
+        <div id="cd-days" class="cd-num">--</div>
+        <div class="cd-lbl">Days</div>
+      </div>
+      <div>
+        <div id="cd-hours" class="cd-num">--</div>
+        <div class="cd-lbl">Hours</div>
+      </div>
+      <div>
+        <div id="cd-mins" class="cd-num">--</div>
+        <div class="cd-lbl">Mins</div>
+      </div>
+      <div>
+        <div id="cd-secs" class="cd-num">--</div>
+        <div class="cd-lbl">Secs</div>
+      </div>
+    </div>
+
+    <div class="cta-stack">
+      <a class="cta-primary" href="https://app.withjoio.com">Get early access</a>
+      <a class="cta-secondary" href="https://app.withjoio.com">Already have an account? Sign in</a>
+    </div>
+
+    <div class="footer">© 2026 JOIO</div>
+  </div>
+
+  <script>
+    (function () {
+      var target = new Date('2026-09-04T10:00:00Z').getTime();
+      var ids = ['cd-days', 'cd-hours', 'cd-mins', 'cd-secs'];
+      var els = ids.map(function (id) { return document.getElementById(id); });
+      function pad(n) { return String(n).padStart(2, '0'); }
+      function tick() {
+        var diff = target - Date.now();
+        if (diff < 0) diff = 0;
+        var d = Math.floor(diff / 86400000);
+        var h = Math.floor((diff % 86400000) / 3600000);
+        var m = Math.floor((diff % 3600000) / 60000);
+        var s = Math.floor((diff % 60000) / 1000);
+        if (els[0]) els[0].textContent = pad(d);
+        if (els[1]) els[1].textContent = pad(h);
+        if (els[2]) els[2].textContent = pad(m);
+        if (els[3]) els[3].textContent = pad(s);
+      }
+      tick();
+      setInterval(tick, 1000);
+    })();
+  </script>
+</body>
+</html>
